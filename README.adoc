@@ -67,6 +67,8 @@ link:https://github.com/antora-supplemental/architexture-theme/issues[Report Bug
 link:https://github.com/antora-supplemental/architexture-theme/issues[Request Feature]
 endif::[]
 
+image::docs/modules/ROOT/images/architexture-theme.png[architexture-theme documentation in the Stone and Graphite palette,width=800]
+
 == About The Project
 
 A bespoke, minimalist architectural theme for Antora documentation, inspired by the "Stone and Graphite" design system.

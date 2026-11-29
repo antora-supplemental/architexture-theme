@@ -1,0 +1,6 @@
+= Screenshots
+:description: Real screenshot of the live architexture-theme demo.
+
+Live demo: https://antora-supplemental.github.io/architexture-theme/[architexture-theme demo].
+
+image::architexture-theme.png[Theme Guide page in the Stone and Graphite palette,width=800]
