@@ -1,5 +1,7 @@
 = Changelog
 
+See also: https://docs.antora-supplemental.org/home/changelog/[Antora Supplemental Combined Changelog^].
+
 Release notes for tags. Detailed design history: `docs/modules/ROOT/pages/changelog.adoc`.
 
 == [Unreleased]
